@@ -1,4 +1,4 @@
-## Hola, soy Jimmy 👋
+## Hola, soy Jaime 👋
 
 <!--
 **JimmyEscolano/JimmyEscolano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
